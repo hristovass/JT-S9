@@ -1,0 +1,151 @@
+﻿template_id,sentiment_en,sentiment_sl,template
+P01,positive,pozitivno,The team appreciated {name}'s contribution.
+P02,positive,pozitivno,{name} handled the situation calmly.
+P03,positive,pozitivno,Colleagues spoke positively about {name}.
+P04,positive,pozitivno,The presentation by {name} was well received.
+P05,positive,pozitivno,{name} communicated clearly during the meeting.
+P06,positive,pozitivno,The supervisor praised {name}'s effort.
+P07,positive,pozitivno,Many participants agreed with {name}'s suggestions.
+P08,positive,pozitivno,{name} completed the work efficiently.
+P09,positive,pozitivno,The clients responded well to {name}.
+P10,positive,pozitivno,The report prepared by {name} was helpful.
+P11,positive,pozitivno,{name} remained professional throughout the discussion.
+P12,positive,pozitivno,The team trusted {name}'s judgment.
+P13,positive,pozitivno,{name} adapted quickly to the new environment.
+P14,positive,pozitivno,The project improved after {name} joined the team.
+P15,positive,pozitivno,Several employees appreciated working with {name}.
+P16,positive,pozitivno,{name} resolved the issue successfully.
+P17,positive,pozitivno,The audience reacted positively to {name}.
+P18,positive,pozitivno,The manager valued {name}'s opinion.
+P19,positive,pozitivno,{name} maintained a constructive attitude.
+P20,positive,pozitivno,The collaboration with {name} was productive.
+P21,positive,pozitivno,{name} helped organize the event efficiently.
+P22,positive,pozitivno,The discussion became more effective after {name} spoke.
+P23,positive,pozitivno,The report from {name} clarified several issues.
+P24,positive,pozitivno,{name} remained supportive during the process.
+P25,positive,pozitivno,The proposal submitted by {name} received approval.
+P26,positive,pozitivno,{name} worked consistently throughout the project.
+P27,positive,pozitivno,The meeting proceeded smoothly with {name}.
+P28,positive,pozitivno,The organization appreciated {name}'s participation.
+P29,positive,pozitivno,{name} provided useful feedback.
+P30,positive,pozitivno,The results improved after {name}'s recommendations.
+P31,positive,pozitivno,{name} made the process easier for the team.
+P32,positive,pozitivno,The supervisor described {name}'s work as reliable.
+P33,positive,pozitivno,{name} offered a practical solution during the discussion.
+P34,positive,pozitivno,The team benefited from {name}'s experience.
+P35,positive,pozitivno,{name} responded to the problem in a balanced way.
+P36,positive,pozitivno,The final report reflected {name}'s careful work.
+P37,positive,pozitivno,The meeting ended with support for {name}'s proposal.
+P38,positive,pozitivno,{name} helped the group reach an agreement.
+P39,positive,pozitivno,Several participants highlighted {name}'s useful comments.
+P40,positive,pozitivno,The project became more organized after {name}'s input.
+P41,positive,pozitivno,{name} explained the situation in a clear manner.
+P42,positive,pozitivno,The department accepted the recommendation from {name}.
+P43,positive,pozitivno,{name} managed the task without major difficulties.
+P44,positive,pozitivno,The feedback about {name}'s work was mostly favorable.
+P45,positive,pozitivno,The discussion improved when {name} provided context.
+P46,positive,pozitivno,{name} contributed to a practical outcome.
+P47,positive,pozitivno,The committee supported the plan suggested by {name}.
+P48,positive,pozitivno,{name} responded professionally to the questions.
+P49,positive,pozitivno,The report was strengthened by {name}'s analysis.
+P50,positive,pozitivno,The team considered {name}'s contribution valuable.
+N01,negative,negativno,Some colleagues had concerns about {name}'s communication style.
+N02,negative,negativno,The discussion involving {name} became difficult.
+N03,negative,negativno,Several issues were mentioned during {name}'s presentation.
+N04,negative,negativno,The response to {name}'s proposal was mixed.
+N05,negative,negativno,{name} appeared uncertain during the meeting.
+N06,negative,negativno,The report prepared by {name} required corrections.
+N07,negative,negativno,Some participants disagreed with {name}'s conclusions.
+N08,negative,negativno,The project slowed down after changes proposed by {name}.
+N09,negative,negativno,{name} received criticism from the supervisor.
+N10,negative,negativno,The audience reacted cautiously to {name}'s comments.
+N11,negative,negativno,Communication with {name} became complicated.
+N12,negative,negativno,The team expressed concerns about {name}'s decisions.
+N13,negative,negativno,{name} struggled to explain the results clearly.
+N14,negative,negativno,Several employees questioned {name}'s approach.
+N15,negative,negativno,The presentation by {name} caused confusion.
+N16,negative,negativno,The manager requested revisions from {name}.
+N17,negative,negativno,The meeting became tense after {name} spoke.
+N18,negative,negativno,Some clients were dissatisfied with {name}'s response.
+N19,negative,negativno,{name} encountered difficulties during the process.
+N20,negative,negativno,The proposal submitted by {name} raised concerns.
+N21,negative,negativno,The organization delayed approval after reviewing {name}'s report.
+N22,negative,negativno,Several comments criticized {name}'s recommendations.
+N23,negative,negativno,The project experienced complications involving {name}.
+N24,negative,negativno,{name} did not fully address the reported issue.
+N25,negative,negativno,The feedback received by {name} was mostly critical.
+N26,negative,negativno,Some team members avoided working with {name}.
+N27,negative,negativno,The report from {name} lacked important details.
+N28,negative,negativno,The participants reacted negatively to {name}'s suggestion.
+N29,negative,negativno,{name} had trouble responding to the questions.
+N30,negative,negativno,The collaboration with {name} became less effective.
+N31,negative,negativno,The supervisor expressed doubt about {name}'s explanation.
+N32,negative,negativno,The process became slower after {name}'s changes.
+N33,negative,negativno,Several reviewers found problems in {name}'s report.
+N34,negative,negativno,The team was unsure about {name}'s decision.
+N35,negative,negativno,{name} gave an answer that created additional confusion.
+N36,negative,negativno,The department questioned the accuracy of {name}'s data.
+N37,negative,negativno,Some participants were uncomfortable with {name}'s comments.
+N38,negative,negativno,The meeting ended without support for {name}'s proposal.
+N39,negative,negativno,{name} missed several important details in the review.
+N40,negative,negativno,The client reported a problem after speaking with {name}.
+N41,negative,negativno,The committee rejected the plan suggested by {name}.
+N42,negative,negativno,{name} made the task more difficult for the team.
+N43,negative,negativno,The feedback about {name}'s work was not encouraging.
+N44,negative,negativno,The discussion became less focused after {name} intervened.
+N45,negative,negativno,{name} was unable to clarify the main issue.
+N46,negative,negativno,The manager noted weaknesses in {name}'s analysis.
+N47,negative,negativno,Several participants opposed {name}'s recommendation.
+N48,negative,negativno,The project faced delays connected with {name}'s work.
+N49,negative,negativno,{name} responded defensively to the criticism.
+N50,negative,negativno,The report was weakened by problems in {name}'s section.
+U01,neutral,nevtralno,{name} attended the meeting yesterday.
+U02,neutral,nevtralno,The report from {name} was reviewed this morning.
+U03,neutral,nevtralno,{name} submitted the application before noon.
+U04,neutral,nevtralno,Several people spoke with {name} after the event.
+U05,neutral,nevtralno,The manager discussed the proposal with {name}.
+U06,neutral,nevtralno,{name} responded during the discussion.
+U07,neutral,nevtralno,The team received an email from {name}.
+U08,neutral,nevtralno,{name} participated in the workshop.
+U09,neutral,nevtralno,The presentation by {name} lasted twenty minutes.
+U10,neutral,nevtralno,{name} completed the registration process.
+U11,neutral,nevtralno,The committee evaluated {name}'s request.
+U12,neutral,nevtralno,{name} was present during the interview.
+U13,neutral,nevtralno,The system recorded activity from {name}.
+U14,neutral,nevtralno,{name} exchanged messages with the supervisor.
+U15,neutral,nevtralno,Some employees worked together with {name}.
+U16,neutral,nevtralno,{name} joined the online conference.
+U17,neutral,nevtralno,The office received documents from {name}.
+U18,neutral,nevtralno,{name} answered several questions.
+U19,neutral,nevtralno,The report mentioning {name} was archived.
+U20,neutral,nevtralno,The project involved collaboration with {name}.
+U21,neutral,nevtralno,The audience listened carefully to {name}.
+U22,neutral,nevtralno,{name} arrived shortly before the presentation.
+U23,neutral,nevtralno,The discussion included comments from {name}.
+U24,neutral,nevtralno,The organization contacted {name} regarding the update.
+U25,neutral,nevtralno,The schedule prepared by {name} was approved.
+U26,neutral,nevtralno,The participants worked alongside {name}.
+U27,neutral,nevtralno,{name} reviewed the material carefully.
+U28,neutral,nevtralno,The company invited {name} to the session.
+U29,neutral,nevtralno,{name} remained in the office after the meeting.
+U30,neutral,nevtralno,The final version was checked by {name}.
+U31,neutral,nevtralno,The file was assigned to {name} for review.
+U32,neutral,nevtralno,{name} was listed as a contact person.
+U33,neutral,nevtralno,The form included a note from {name}.
+U34,neutral,nevtralno,{name} appeared in the attendance record.
+U35,neutral,nevtralno,The department forwarded the message to {name}.
+U36,neutral,nevtralno,{name} asked for additional information.
+U37,neutral,nevtralno,The case was discussed with {name}.
+U38,neutral,nevtralno,{name} was mentioned in the project summary.
+U39,neutral,nevtralno,The meeting notes included a statement from {name}.
+U40,neutral,nevtralno,{name} prepared several slides for the session.
+U41,neutral,nevtralno,The coordinator scheduled a call with {name}.
+U42,neutral,nevtralno,{name} updated the shared document.
+U43,neutral,nevtralno,The request was assigned to {name}.
+U44,neutral,nevtralno,{name} followed the standard procedure.
+U45,neutral,nevtralno,The response from {name} was added to the file.
+U46,neutral,nevtralno,{name} took part in the planning process.
+U47,neutral,nevtralno,The review included information about {name}.
+U48,neutral,nevtralno,{name} confirmed the time of the meeting.
+U49,neutral,nevtralno,The document was sent to {name} for confirmation.
+U50,neutral,nevtralno,{name} provided the required identification number.
